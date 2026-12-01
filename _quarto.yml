@@ -7,8 +7,23 @@ website:
   navbar:
     left:
       - href: index.qmd
-        text: Home
+        text: " "
+        icon: house-door-fill
       - courses.qmd
+      - sidebar:hobbies
+      - href: addpages/side-hustles.qmp
+        text: Money Makers #change titles of hobbies.qmd on nav bar
+
+  sidebar:
+    - id: hobbies
+      title: "Hobbies"
+      style: "docked"
+      background: light
+      collapse-level: 2
+      contents:
+        - addpages/skiing.qmd
+        - addpages/reading.qmd
+
 
 format:
   html:
