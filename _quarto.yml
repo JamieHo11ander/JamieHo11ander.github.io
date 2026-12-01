@@ -3,12 +3,12 @@ project:
   output-dir: docs
 
 website:
-  title: "JamieHo11ander.github.io"
+  title: "Jamie Hollander"
   navbar:
     left:
       - href: index.qmd
         text: Home
-      - about.qmd
+      - courses.qmd
 
 format:
   html:

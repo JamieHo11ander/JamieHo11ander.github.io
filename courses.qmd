@@ -1,0 +1,16 @@
+---
+title: "Courses"
+date-modified: last-modified
+---
+
+## Current Courses
+
+- STATS 545
+
+- GEOS 500
+
+- GEOG 397
+
+## Past Courses
+
+- add some here

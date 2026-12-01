@@ -1,5 +1,12 @@
 ---
-title: "JamieHo11ander.github.io"
+title: "Jamie Hollander"
+about: 
+  template: jolla
+  image: images/avatar.png
+  links: 
+    - icon: github
+      text: Github
+      href: https://github.com/JamieHo11ander
 ---
 
 This is a Quarto website.
