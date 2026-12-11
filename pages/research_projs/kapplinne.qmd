@@ -1,0 +1,13 @@
+---
+title: "Lake Linné Hydroclimate Study"
+image: "images/kapplinne.JPG"
+format: html
+---
+
+![](images/kapplinne.JPG)
+
+## Summary
+
+In the summer of 2024 I had the opportunity to assist Prof. Michael Retelle on a field campaign for a long-term monitoring study of Lake Linné, Svalbard. This site has over 20 years of weather, sediment, and water-quality measurements at the lake to assess how the system is responding to rapidly changing climate conditions.
+
+I also had the chance to work as a sediment lab technician during my time at Bates College, where I processed and analyzed sediment samples collected from Lake Linné.

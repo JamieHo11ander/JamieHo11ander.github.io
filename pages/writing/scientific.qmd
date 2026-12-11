@@ -1,0 +1,11 @@
+---
+title: "Publications"
+format: html
+date-modified: last-modified
+---
+
+Here is a list of my scientific publications:
+
+- Kleber, G. E., Mannerfelt, E. S., Schloemer, S., Senger, K., Magerl, L., Hensgens, G., Enzenhofer, U., **Hollander, J.**, Schmidt, L. S., Waaler, S., & Hodson, A. J. (2026). Subglacial geology and thermal conditions regulate methane emissions from Svalbard glaciers. Nature Communications, 17(1), 9347. <https://doi.org/10.1038/s41467-026-77190-z>
+
+- Hodson, A., Kleber, G., Platt, S., Kalenitchenko, D., Hensgens, G., Irvine-Fynn, T., Senger, K., Tveit, A., Øvreås, L., ten Hietbrink, S., **Hollander, J.**, Ammerlaan, F., Damm, E., Römer, M., Fransson, A., Chierici, M., Delpeck, L.-M., Pirk, N., Sen, A., & Redeker, K. (2025). Methane in Svalbard (SvalGaSess). In SESS Report 2024 - The State of Environmental Science in Svalbard - an Annual Report (Pp. 106 - 137). Svalbard Integrated Arctic Observing System. <https://doi.org/10.5281/zenodo.14425572>

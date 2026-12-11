@@ -1,0 +1,11 @@
+---
+title: "Methane Transport from Svalbard's Glaciers"
+image: "images/glacierCH4.jpg"
+format: html
+---
+
+![](images/glacierCH4.JPG)
+
+## Summary
+
+During my Fulbright Norway Research Grant in 2024-2025, I had the opportunity to join Professor Andrew Hodson and Dr. Gabrielle Kleber on various field campaigns assessing methane dynamics in glacial environments in Svalbard.

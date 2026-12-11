@@ -1,0 +1,9 @@
+---
+title: "Theses"
+format: html
+date-modified: last-modified 
+---
+
+Here is a list of my completed theses:
+
+- Hollander, J.W. 2024. Carbon Dynamics Upstream and Downstream of a Tidal Restriction in Drakes Island Salt Marsh, Wells, Maine. SCARAB, Honors Theses. 456. <https://scarab.bates.edu/honorstheses/456>

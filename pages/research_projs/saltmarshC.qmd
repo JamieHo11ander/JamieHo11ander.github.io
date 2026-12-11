@@ -1,0 +1,15 @@
+---
+title: "Carbon Cycling in Tidally Restricted Salt Marshes"
+image: "images/saltmarsh_c.jpg"
+format: html
+---
+
+![](images/saltmarsh_c.jpg)
+
+## Summary
+
+For my undergraduate honors thesis at Bates College, I investigated carbon dynamics in the tidally restricted Drakes Island Salt Marsh in Wells, Maine, USA. My thesis was based on work I conducted over two summers under the supervision of Professor Beverly Johnson.
+
+I collected a variety of field data, including salt marsh sediment cores, greenhouse gas measurements, porewater salinity, and vegetation surveys. I analyzed my sediment cores for carbon density, sedimentation rates, and stable isotope values to understand how a road cutting through the marsh impacted carbon storage upstream and downstream of the road. I also assessed methane fluxes on the upstream and downstream sides of the marsh to evaluated the impact of restricted tidal activity and increased freshwater inundation on emissions.
+
+I concluded that the restriction was associated with increased methane emissions in the upstream area of the marsh, in addition to increased carbon sequestion rates.

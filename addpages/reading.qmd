@@ -1,6 +1,0 @@
----
-title: "reading"
-format: html
----
-
-## this page has books i've read

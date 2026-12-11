@@ -1,0 +1,17 @@
+---
+title: "Research"
+listing: 
+  - id: rl
+    fields: [image, title]
+    categories: true
+    contents: research_projs
+    type: grid
+    sort: false
+format: html
+date-modified: last-modified 
+---
+
+Explore the different research projects I've been involved in!
+
+::: {#rl}
+:::

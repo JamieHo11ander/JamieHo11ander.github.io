@@ -4,32 +4,32 @@ project:
 
 website:
   title: "Jamie Hollander"
+  favicon: "images/JH_fav_2.png"
   navbar:
+    search: true
     left:
       - href: index.qmd
         text: " "
         icon: house-door-fill
-      - courses.qmd
-      - sidebar:hobbies
-      - href: addpages/side-hustles.qmp
-        text: Money Makers #change titles of hobbies.qmd on nav bar
+      - pages/Research.qmd
+      - pages/Teaching.qmd
+      - sidebar:writing
 
   sidebar:
-    - id: hobbies
-      title: "Hobbies"
+    - id: writing
+      title: "Writing"
       style: "docked"
       background: light
       collapse-level: 2
       contents:
-        - addpages/skiing.qmd
-        - addpages/reading.qmd
-
+        - pages/writing/scientific.qmd
+        - pages/writing/theses.qmd
+        - pages/writing/science_comms.qmd
 
 format:
   html:
     theme:
-      - cosmo
-      - brand
+      - minty
     css: styles.css
     toc: true
 

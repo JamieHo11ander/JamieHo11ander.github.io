@@ -1,0 +1,15 @@
+---
+title: "Science Communication"
+format: html
+date-modified: last-modified 
+---
+
+Here is a list of my selected science communications publications:
+
+- Hollander, J. (2025, May 19). 72 kg of waste removed from Tromsø’s shores. Rissa Citizen Science News & Stories. <https://www.rissa-cs.org/post/72-kg-of-waste-removed-from-troms-s-shores>
+
+- Hollander, J. (2025). Jamie's Journey to Norway. Reach the World. <https://www.reachtheworld.org/jamies-journey-norway>
+
+- Hollander, J. (2025, April 1). Three-dimensional modelling study reveals new insights into circulation in ice-covered lakes. iC3 News and Events. <https://ic3.uit.no/news/ice-covered-lakes>
+
+- Hollander, J. (2025, February 21). Sparking scientific curiosity in Arctic Students: How they’re tackling big questions. EGU Geology. <https://blogs.egu.eu/geolog/2025/02/21/science-for-schools-is-good-for-everyone/>

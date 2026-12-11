@@ -1,30 +1,102 @@
 [
   {
-    "objectID": "courses.html",
-    "href": "courses.html",
-    "title": "Courses",
+    "objectID": "pages/writing/science_comms.html",
+    "href": "pages/writing/science_comms.html",
+    "title": "Science Communication",
     "section": "",
-    "text": "STATS 545\nGEOS 500\nGEOG 397"
+    "text": "Here is a list of my selected science communications publications:\n\nHollander, J. (2025, May 19). 72 kg of waste removed from Tromsø’s shores. Rissa Citizen Science News & Stories. https://www.rissa-cs.org/post/72-kg-of-waste-removed-from-troms-s-shores\nHollander, J. (2025). Jamie’s Journey to Norway. Reach the World. https://www.reachtheworld.org/jamies-journey-norway\nHollander, J. (2025, April 1). Three-dimensional modelling study reveals new insights into circulation in ice-covered lakes. iC3 News and Events. https://ic3.uit.no/news/ice-covered-lakes\nHollander, J. (2025, February 21). Sparking scientific curiosity in Arctic Students: How they’re tackling big questions. EGU Geology. https://blogs.egu.eu/geolog/2025/02/21/science-for-schools-is-good-for-everyone/",
+    "crumbs": [
+      "Science Communication"
+    ]
   },
   {
-    "objectID": "courses.html#current-courses",
-    "href": "courses.html#current-courses",
-    "title": "Courses",
+    "objectID": "pages/writing/theses.html",
+    "href": "pages/writing/theses.html",
+    "title": "Theses",
     "section": "",
-    "text": "STATS 545\nGEOS 500\nGEOG 397"
+    "text": "Here is a list of my completed theses:\n\nHollander, J.W. 2024. Carbon Dynamics Upstream and Downstream of a Tidal Restriction in Drakes Island Salt Marsh, Wells, Maine. SCARAB, Honors Theses. 456. https://scarab.bates.edu/honorstheses/456",
+    "crumbs": [
+      "Theses"
+    ]
   },
   {
-    "objectID": "courses.html#past-courses",
-    "href": "courses.html#past-courses",
-    "title": "Courses",
-    "section": "Past Courses",
-    "text": "Past Courses\n\nadd some here"
+    "objectID": "pages/research_projs/kapplinne.html#summary",
+    "href": "pages/research_projs/kapplinne.html#summary",
+    "title": "Lake Linné Hydroclimate Study",
+    "section": "Summary",
+    "text": "Summary\nIn the summer of 2024 I had the opportunity to assist Prof. Michael Retelle on a field campaign for a long-term monitoring study of Lake Linné, Svalbard. This site has over 20 years of weather, sediment, and water-quality measurements at the lake to assess how the system is responding to rapidly changing climate conditions.\nI also had the chance to work as a sediment lab technician during my time at Bates College, where I processed and analyzed sediment samples collected from Lake Linné."
   },
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
+    "objectID": "pages/research_projs/lakeCH4.html#summary",
+    "href": "pages/research_projs/lakeCH4.html#summary",
+    "title": "Boreal Lake Methane Dynamics",
+    "section": "Summary",
+    "text": "Summary\nFor my master’s research within the Boreal-Arctic Biogeochemistry Lab (BAB Lab), I am investigating methane (CH4) dynamics in large, deep lakes in the Boreal-Arctic. Specifically, I am investigating the “methane paradox”, a phenomenon where we are seeing higher-than-expected methane concentrations in stratified, well-oxygentated lakes, which were previously thought to contain negligible amounts of methane. This work has implications for how we incorporate large lakes into methane emissions models, impacting greenhouse gas budgets and emissions reductions targets at the local to global scale.\nFor this project, I am working closely with the Kaska Land Guardians. In 2025, the BAB Lab and Guardians collaborated to establish a long-term lake monitoring program to assess the impacts of climate change on community-valued lakes. The Guardians provide us access to these sites, share their knowledge of the land, and contribute to sample collection. All the data collected for this study is shared directly with the community."
+  },
+  {
+    "objectID": "pages/Teaching.html",
+    "href": "pages/Teaching.html",
+    "title": "Teaching",
     "section": "",
-    "text": "About this site\n\n1 + 1\n\n[1] 2"
+    "text": "I believe that to be a good scientist, you also need to be a good educator and communicator. The ability to convey complex topics to a variety of audiences is a vital skill. This translation not only allows more people to engage meaningfully in science, but it also solidifies my own knowledge in the process.\nIn my teaching roles, I strive to foster an environment of curiosity, engagement, and encouragement. I live to see the “aha!” moments in students.\nI actively seek out opportunities to share my knowledge and passion with others, in addition to opportunities to solidify my own teaching skills."
+  },
+  {
+    "objectID": "pages/Teaching.html#teaching-experience",
+    "href": "pages/Teaching.html#teaching-experience",
+    "title": "Teaching",
+    "section": "Teaching Experience",
+    "text": "Teaching Experience\n\nGraduate Teaching Assistant, University of British Columbia (September 2026 - December 2026)\nCourse: GEOG 121- Geography, Environment, and Globalization\n\nFacilitated weekly discussion groups to solidify course concepts, promote analytical skills, and encourage participation\nAttended lectures, communicated with students and teaching team, and marked assignments\n\n\n\nGuest Lecturer, UNIS - The University Centre in Svalbard (July 2024 - August 2024)\nCourse: AG220 - Environmental Change in the High Arctic Landscape of Svalbard\n\nLed small groups of bachelor’s students on field work around Longyearbyen and the Longyearbreen glacier \nFacilitated workshops relating to lab procedures and data processing\n\n\n\nTeaching Assistant, Bates College (January 2023 - May 2024)\nCourses: EACS 103- Earth Surface Environments and Environmental Change, EACS 210- Sedimentary Processes and Environments, and EACS 240- Environmental Geochemistry\n\nAssisted with preparation, instruction, and execution of labs\nHosted office hours to tutor students on course, lab, and field content"
+  },
+  {
+    "objectID": "pages/Teaching.html#teaching-trainings",
+    "href": "pages/Teaching.html#teaching-trainings",
+    "title": "Teaching",
+    "section": "Teaching Trainings",
+    "text": "Teaching Trainings\n\nClassroom Climate TA Training, University of British Columbia (September 2026)\n\nAttended training to develop skills in navigating and engaging with Indigenous knowledges and topics in the classroom, with an emphasis on creating a welcoming and inclusive learning environment for everyone.\n\n\n\niEarth Geolearning Forum, Tromsø, Norway (November 2024)\n\nAttended two-day workshop discussing strategies and tools for creating engaging, hands-on learning environments in the geosciences."
+  },
+  {
+    "objectID": "pages/Teaching.html#other-education-and-mentorship-experiences",
+    "href": "pages/Teaching.html#other-education-and-mentorship-experiences",
+    "title": "Teaching",
+    "section": "Other Education and Mentorship Experiences",
+    "text": "Other Education and Mentorship Experiences\n\nReach the World Traveler Buddy (January 2025 – April 2025)\n\nCreated weekly blog posts and hosted Zoom calls for 1st grade classroom in Lewiston, Maine about experiences working as a scientist and traveling in Norway\nAwarded “Best of the Best” Traveler for the Winter 2025 cycle\n\n\n\nBates Book Buddies Volunteer, Montello Elementary School (September 2023 - May 2024)\n\nRead aloud one-on-one to elementary school students to promote literacy and excitement for reading"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Jamie Hollander",
+    "section": "",
+    "text": "Hello! My name is Jamie Hollander. I am a current MSc Student in Geography at the University of British Columbia, where I am conducting research with the Boreal-Arctic Biogeochemistry Lab. Explore this website to learn about my work, projects, and interests!\n\n\n\n\n\n\nNote\n\n\n\nThis website is a work in progress, and will continue to be updated as needed\n\n\n\nEducation\n\n\n\nDegree\nInstitution\nYears\n\n\n\n\nMSc in Geography\nUniversity of British Columbia\n2026 - Present\n\n\nBA in Earth and Climate Sciences\nBates College\n2020 - 2024\n\n\n\n\n\nDownload My CV\nLast Modified: December 9, 2026"
+  },
+  {
+    "objectID": "pages/Research.html",
+    "href": "pages/Research.html",
+    "title": "Research",
+    "section": "",
+    "text": "Explore the different research projects I’ve been involved in!\n\n\n\n\n\n\n\n\n\n\nBoreal Lake Methane Dynamics\n\n\n\n\n\n\n\n\n\n\n\n\nMethane Transport from Svalbard’s Glaciers\n\n\n\n\n\n\n\n\n\n\n\n\nLake Linné Hydroclimate Study\n\n\n\n\n\n\n\n\n\n\n\n\nCarbon Cycling in Tidally Restricted Salt Marshes\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "pages/research_projs/glacierC.html#summary",
+    "href": "pages/research_projs/glacierC.html#summary",
+    "title": "Methane Transport from Svalbard’s Glaciers",
+    "section": "Summary",
+    "text": "Summary\nDuring my Fulbright Norway Research Grant in 2024-2025, I had the opportunity to join Professor Andrew Hodson and Dr. Gabrielle Kleber on various field campaigns assessing methane dynamics in glacial environments in Svalbard."
+  },
+  {
+    "objectID": "pages/research_projs/saltmarshC.html#summary",
+    "href": "pages/research_projs/saltmarshC.html#summary",
+    "title": "Carbon Cycling in Tidally Restricted Salt Marshes",
+    "section": "Summary",
+    "text": "Summary\nFor my undergraduate honors thesis at Bates College, I investigated carbon dynamics in the tidally restricted Drakes Island Salt Marsh in Wells, Maine, USA. My thesis was based on work I conducted over two summers under the supervision of Professor Beverly Johnson.\nI collected a variety of field data, including salt marsh sediment cores, greenhouse gas measurements, porewater salinity, and vegetation surveys. I analyzed my sediment cores for carbon density, sedimentation rates, and stable isotope values to understand how a road cutting through the marsh impacted carbon storage upstream and downstream of the road. I also assessed methane fluxes on the upstream and downstream sides of the marsh to evaluated the impact of restricted tidal activity and increased freshwater inundation on emissions.\nI concluded that the restriction was associated with increased methane emissions in the upstream area of the marsh, in addition to increased carbon sequestion rates."
+  },
+  {
+    "objectID": "pages/writing/scientific.html",
+    "href": "pages/writing/scientific.html",
+    "title": "Publications",
+    "section": "",
+    "text": "Here is a list of my scientific publications:\n\nKleber, G. E., Mannerfelt, E. S., Schloemer, S., Senger, K., Magerl, L., Hensgens, G., Enzenhofer, U., Hollander, J., Schmidt, L. S., Waaler, S., & Hodson, A. J. (2026). Subglacial geology and thermal conditions regulate methane emissions from Svalbard glaciers. Nature Communications, 17(1), 9347. https://doi.org/10.1038/s41467-026-77190-z\nHodson, A., Kleber, G., Platt, S., Kalenitchenko, D., Hensgens, G., Irvine-Fynn, T., Senger, K., Tveit, A., Øvreås, L., ten Hietbrink, S., Hollander, J., Ammerlaan, F., Damm, E., Römer, M., Fransson, A., Chierici, M., Delpeck, L.-M., Pirk, N., Sen, A., & Redeker, K. (2025). Methane in Svalbard (SvalGaSess). In SESS Report 2024 - The State of Environmental Science in Svalbard - an Annual Report (Pp. 106 - 137). Svalbard Integrated Arctic Observing System. https://doi.org/10.5281/zenodo.14425572",
+    "crumbs": [
+      "Publications"
+    ]
   }
 ]

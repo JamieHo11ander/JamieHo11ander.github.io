@@ -1,6 +1,0 @@
----
-title: "side-hustles"
-format: html
----
-
-## this page has my different hobbies
